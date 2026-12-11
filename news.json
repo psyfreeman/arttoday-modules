@@ -1,16 +1,26 @@
 [
   {
-    "id": "ARTnews-1796940241848-0",
-    "title": "Исполнитель художественного слова Симеон Баркли стал лауреатом Премии Тернера 2026 года",
+    "id": "ARTnews-1796966461120-0",
+    "title": "Долгое время скрытый от глаз «Мыслитель» Родена продан в Женеве за 7,2 млн евро, что ниже верхней границы оценочной стоимости",
+    "source": "ARTnews",
+    "category": "Market",
+    "date": "11 дек. 2026 г.",
+    "summary": "Рекорд аукционной цены на «Мыслителя» был установлен в 2013 году, когда Sotheby's продал отливку, выполненную в первой половине 1906 года, за 15,3 миллиона долларов.",
+    "url": "https://www.artnews.com/art-news/news/rodin-long-hidden-thinker-sold-7-2-m-below-high-estimate-1234810339/",
+    "imageURL": null
+  },
+  {
+    "id": "ARTnews-1796966463321-1",
+    "title": "Исполнитель художественного слова Симеон Баркли стал лауреатом премии Тернера 2026 года",
     "source": "ARTnews",
     "category": "Market",
     "date": "10 дек. 2026 г.",
-    "summary": "Барклай получает денежную премию в размере 25 000 фунтов стерлингов (33 800 долларов США).",
+    "summary": "Барклай получает денежный приз в размере 25 000 фунтов стерлингов (33 800 долларов США).",
     "url": "https://www.artnews.com/art-news/news/2026-turner-prize-spoken-word-artist-simeon-barclay-1234810303/",
     "imageURL": null
   },
   {
-    "id": "ARTnews-1796940244514-1",
+    "id": "ARTnews-1796966465918-2",
     "title": "Директор Музея Виктории и Альберта поддерживает юридическую экспертизу, которая может проложить путь к возвращению мраморных скульптур Парфенона",
     "source": "ARTnews",
     "category": "Market",
@@ -20,7 +30,7 @@
     "imageURL": null
   },
   {
-    "id": "ARTnews-1796940246972-2",
+    "id": "ARTnews-1796966468195-3",
     "title": "Выяснилось, что золотые ритуальные подношения, сделанные народом мусика, создавались несколькими людьми на протяжении нескольких поколений",
     "source": "ARTnews",
     "category": "Market",
@@ -30,8 +40,8 @@
     "imageURL": null
   },
   {
-    "id": "ARTnews-1796940249526-3",
-    "title": "Представитель Трампа заявляет, что Государственный департамент обеспечивает «художественное совершенство», а не принципы разнообразия, равенства и инклюзивности, в Национальной галерее искусств",
+    "id": "ARTnews-1796966470559-4",
+    "title": "Представитель Трампа заявляет, что Государственный департамент обеспечивает «художественное совершенство», а не DEI, в Национальной галерее искусств",
     "source": "ARTnews",
     "category": "Market",
     "date": "10 дек. 2026 г.",
@@ -40,27 +50,37 @@
     "imageURL": null
   },
   {
-    "id": "ARTnews-1796940251855-4",
-    "title": "Отмененная книжная ярмарка Pioneer Works меняет название на Playback и получает новую площадку в Ред-Хуке",
+    "id": "ARTnews-1796966473330-5",
+    "title": "Отмененная книжная ярмарка Pioneer Works меняет название на Playback и находит новое место проведения в Ред-Хуке",
     "source": "ARTnews",
     "category": "Market",
     "date": "10 дек. 2026 г.",
-    "summary": "Playback совместно организует Центр искусства и политики Веры Лист при Новой школе.",
+    "summary": "Playback совместно организуется Центром искусства и политики Веры Лист в Новой школе.",
     "url": "https://www.artnews.com/art-news/news/pioneer-works-cancelled-book-fair-press-play-playback-1234810250/",
     "imageURL": null
   },
   {
-    "id": "ARTnews-1796940254774-5",
-    "title": "Чикагский художественный институт возвращает украденную камбоджийскую бронзовую статуэтку, связанную с контрабандистом Дугласом Лэтчфордом",
-    "source": "ARTnews",
+    "id": "Artnet News-1796966476408-0",
+    "title": "Легенда стрит-арта Ли Киньонс о мифах и таинственности граффити",
+    "source": "Artnet News",
     "category": "Market",
     "date": "10 дек. 2026 г.",
-    "summary": "Бронзовая статуэтка высотой 15 см, изображающая гневное буддийское божество Хеваджру, была незаконно вывезена из Камбоджи в 1990-х годах.",
-    "url": "https://www.artnews.com/art-news/news/art-institute-of-chicago-returns-looted-cambodian-bronze-1234810232/",
+    "summary": "На этой неделе — специальный выпуск от Artnet Airwaves, нашего мероприятия в прямом эфире, проводимого в партнерстве с Untitled Art, Майами-Бич. Публикация «Легенда стрит-арта Ли Киньонес о мифах и таинственности граффити» впервые появилась на сайте Artnet News.",
+    "url": "https://news.artnet.com/multimedia/street-art-legend-lee-quinones-on-the-myths-and-mystique-of-graffiti-2847532",
     "imageURL": null
   },
   {
-    "id": "Artnet News-1796940257389-0",
+    "id": "Artnet News-1796966479458-1",
+    "title": "Галерея Goodman отмечает 60-летие выставкой «Как жить вместе» в Кейптауне",
+    "source": "Artnet News",
+    "category": "Market",
+    "date": "10 дек. 2026 г.",
+    "summary": "Юбилейная выставка объединяет всемирно признанных художников, таких как Йинка Шонибаре и Леонардо Дрю, и представителей нового поколения южноафриканских авторов. Публикация «Галерея Goodman отмечает 60-летие выставкой “Как жить вместе” в Кейптауне» впервые появилась на сайте Artnet News.",
+    "url": "https://news.artnet.com/art-world/goodman-gallery-how-to-live-together-cape-town-2847447",
+    "imageURL": null
+  },
+  {
+    "id": "Artnet News-1796966482004-2",
     "title": "У музея Гуггенхайма в Абу-Даби грандиозные амбиции. Оправдаются ли они?",
     "source": "Artnet News",
     "category": "Market",
@@ -70,7 +90,7 @@
     "imageURL": null
   },
   {
-    "id": "Artnet News-1796940259886-1",
+    "id": "Artnet News-1796966485124-3",
     "title": "Премия Тернера 2026 года присуждена Симеону Баркли за «атмосферное» произведение в жанре спикенворда",
     "source": "Artnet News",
     "category": "Market",
@@ -80,127 +100,167 @@
     "imageURL": null
   },
   {
-    "id": "Artnet News-1796940262415-2",
+    "id": "Artnet News-1796966487348-4",
     "title": "Кенни Шахтер рассказывает о «Пороках Майами», аукционах и многом другом",
     "source": "Artnet News",
     "category": "Market",
     "date": "10 дек. 2026 г.",
-    "summary": "Пьер Чен покупает, Лоран Ашер продает, кармические обвинения и приближающийся день рождения! Публикация «Кенни Шахтер рассказывает о пороках Майами, аукционах и многом другом» впервые появилась на сайте Artnet News.",
+    "summary": "Пьер Чэнь покупает, Лоран Ашер продает, кармические обвинения и приближающийся день рождения! Статья «Кенни Шахтер рассказывает о пороках Майами, аукционах и многом другом» впервые была опубликована на сайте Artnet News.",
     "url": "https://news.artnet.com/art-world/kenny-schachter-art-basel-miami-beach-2-2847547",
     "imageURL": null
   },
   {
-    "id": "Artnet News-1796940265086-3",
-    "title": "Куртка Майкла Джексона из клипа «Thriller» продана за 13,3 млн долларов",
+    "id": "Artnet News-1796966490840-5",
+    "title": "Куртка Майкла Джексона из клипа «Thriller» продана за 13,3 млн долларов",
     "source": "Artnet News",
     "category": "Market",
     "date": "10 дек. 2026 г.",
-    "summary": "Кроме того, уединенный художник Питер Янг скончался в возрасте 86 лет, у Meow Wolf появился новый проект, а также другие новости из мира искусства. Публикация «Куртка Майкла Джексона из клипа \"Thriller\" продана за 13,3 млн долларов» впервые появилась на сайте Artnet News.",
+    "summary": "Кроме того, уединенный художник Питер Янг скончался в возрасте 86 лет, у Meow Wolf появился новый проект, а также другие новости из мира искусства. Публикация «Куртка Майкла Джексона из клипа “Thriller” продана за 13,3 млн долларов» впервые появилась на сайте Artnet News.",
     "url": "https://news.artnet.com/artnet-bulletin/michael-jackson-thriller-jacket-sells-for-13-3m-2845479",
     "imageURL": null
   },
   {
-    "id": "Artnet News-1796940267604-4",
-    "title": "Балканский? Эротический? Эпический? Смысл сексуального шедевра Марины Абрамович в Парк-авеню Армори",
-    "source": "Artnet News",
-    "category": "Market",
-    "date": "10 дек. 2026 г.",
-    "summary": "В возрасте 80 лет художница представляет четырехчасовое зрелище, сочетающее в себе народные обряды, обнаженную натуру и автобиографию. Публикация «Балканская? Эротическая? Эпическое? Смысл сексуального шедевра Марины Абрамович в Парк-авеню Армори впервые опубликован на Artnet News.",
-    "url": "https://news.artnet.com/art-world/balkan-erotic-epic-review-2847613",
-    "imageURL": null
+    "id": "NFT Culture-1796966493707-0",
+    "title": "NFT на MakersPlace: как найти и получить свои токены после закрытия платформы",
+    "source": "NFT Culture",
+    "category": "NFT",
+    "date": "4 дек. 2026 г.",
+    "summary": "NFT MakersPlace, оставшиеся на хранении, были переведены в MetaKeep. Как их получить, почему некоторые из них отображаются как токены ERC-20 и где теперь хранятся произведения искусства. Публикация «NFT MakersPlace: как найти и получить свои токены после закрытия платформы» впервые появилась на сайте NFT CULTURE.",
+    "url": "https://www.nftculture.com/digital-ownership/makersplace-nfts/",
+    "imageURL": "https://d34jlxpwrja7q9.cloudfront.net/wp-content/uploads/2026/12/makersplace-nfts-collage.jpg"
   },
   {
-    "id": "Artnet News-1796940270438-5",
-    "title": "Картина Тернера продана в Лондоне за 45,5 млн долларов — рекорд с большой оговоркой",
-    "source": "Artnet News",
-    "category": "Market",
-    "date": "9 дек. 2026 г.",
-    "summary": "Легендарный пейзаж Рима был продан за рекордную сумму в 2014 году. Публикация «Картина Тернера продана в Лондоне за 45,5 млн долларов — рекорд с большим вопросительным знаком» впервые появилась на Artnet News.",
-    "url": "https://news.artnet.com/market/jmw-turner-auction-record-2847316",
-    "imageURL": null
+    "id": "NFT Culture-1796966496177-1",
+    "title": "Подарок цифрового искусства LACMA: 10 работ из более чем 240 пожертвованных",
+    "source": "NFT Culture",
+    "category": "NFT",
+    "date": "3 дек. 2026 г.",
+    "summary": "Коллекция цифрового искусства, подаренная LACMA, включает более 240 работ 80 художников — от AARON Гарольда Коэна до CryptoPunks и Bored Apes. Вот 10 из них, о которых стоит знать. Публикация «Подарок цифрового искусства для LACMA: 10 произведений из более чем 240 пожертвованных, которые стоит знать» впервые появилась на сайте NFT CULTURE.",
+    "url": "https://www.nftculture.com/nft-art/lacma-digital-art-gift/",
+    "imageURL": "https://d34jlxpwrja7q9.cloudfront.net/wp-content/uploads/2026/12/lacma-digital-art-gift-collage.jpg"
   },
   {
-    "id": "NFT Now-1796940283105-0",
+    "id": "NFT Culture-1796966498438-2",
+    "title": "Эксплойт ApeChain: 5 вещей, которые должны знать держатели, поскольку Yuga обещает 138 млн APE",
+    "source": "NFT Culture",
+    "category": "NFT",
+    "date": "3 дек. 2026 г.",
+    "summary": "Разъяснение взлома ApeChain для держателей: Yuga выделит 138 млн APE из своей казны, стейкинг приостановлен, а запуск Otherside отложен. Статья «Эксплойт ApeChain: 5 вещей, которые должны знать держатели, поскольку Yuga обещает выделить 138 млн APE» впервые была опубликована на сайте NFT CULTURE.",
+    "url": "https://www.nftculture.com/yuga-labs/apechain-exploit/",
+    "imageURL": "https://d34jlxpwrja7q9.cloudfront.net/wp-content/uploads/2026/12/apechain-exploit-collage.jpg"
+  },
+  {
+    "id": "NFT Culture-1796966501052-3",
+    "title": "Продажи NFT 1 декабря 2026 года: 29,97 млн $, а самая крупная «продажа» была займом",
+    "source": "NFT Culture",
+    "category": "NFT",
+    "date": "2 дек. 2026 г.",
+    "summary": "Продажи NFT 1 декабря 2026 года: 29,97 млн долларов на CryptoSlam. Мы проверили топ-5 в блокчейне: сделка № 1 на сумму 490 000 $ оказалась займом, и только одна из них была настоящей продажей коллекционеру. Публикация «Продажи NFT 1 декабря 2026 года: 29,97 млн долларов, а крупнейшая „продажа“ оказалась займом» впервые появилась на сайте NFT CULTURE.",
+    "url": "https://www.nftculture.com/nft-news/nft-sales-this-week-dec-1-2026/",
+    "imageURL": "https://d34jlxpwrja7q9.cloudfront.net/wp-content/uploads/2026/12/nft-sales-dec-1-2026-collage.jpg"
+  },
+  {
+    "id": "NFT Culture-1796966503369-4",
+    "title": "Гид по Art Basel Miami 2026: ярмарка, неделя и как спланировать поездку",
+    "source": "NFT Culture",
+    "category": "NFT",
+    "date": "1 дек. 2026 г.",
+    "summary": "Гид по Art Basel Miami 2026: дни для широкой публики — 4–6 декабря, VIP-дни — 2–3 декабря, Zero 10, сопутствующие ярмарки и советы по планированию недели. Публикация «Гид по Art Basel Miami 2026: ярмарка, неделя и как всё спланировать» впервые появилась на сайте NFT CULTURE.",
+    "url": "https://www.nftculture.com/nft-events/art-basel-miami-2026-guide/",
+    "imageURL": "https://d34jlxpwrja7q9.cloudfront.net/wp-content/uploads/2026/12/Art_Basel_Miami_2026_guide_collage.jpg"
+  },
+  {
+    "id": "NFT Culture-1796966506017-5",
+    "title": "Лучшие новостные сайты об NFT: 7 ресурсов, которые будут освещать тему NFT и в 2026 году",
+    "source": "NFT Culture",
+    "category": "NFT",
+    "date": "27 нояб. 2026 г.",
+    "summary": "Лучшие новостные сайты об NFT, которые мы проверили 27 ноября 2026 года: 7 из них по-прежнему освещают темы NFT и цифрового искусства (сгруппированы по профилю читателей), а еще 10 прекратили свою деятельность или сменили направление. Публикация «Лучшие новостные сайты об NFT: 7 ресурсов, которые всё еще освещают тему NFT в 2026 году» впервые появилась на сайте NFT CULTURE.",
+    "url": "https://www.nftculture.com/nft-news/best-nft-news-sites/",
+    "imageURL": "https://d34jlxpwrja7q9.cloudfront.net/wp-content/uploads/2026/11/best-nft-news-sites-collage.jpg"
+  },
+  {
+    "id": "NFT Now-1796966509644-0",
     "title": "Представляем Now Media: голос цифровой культуры",
     "source": "NFT Now",
     "category": "NFT",
     "date": "15 июл. 2025 г.",
-    "summary": "Мы живем в эпоху шума. Я чувствую это каждый день, когда просыпаюсь, захожу на платформы, где мы собираемся, и пытаюсь найти смысл среди хаоса. Я не могу сосчитать, сколько раз я ловил себя на том, что просматриваю свою ленту в неподходящее время, запутавшись в бесконечном потоке кликбейтных заголовков […] Публикация «Представляем Now Media: голос цифровой культуры» впервые появилась на nft now.",
+    "summary": "Мы живем в эпоху шума. Я чувствую это каждый день, когда просыпаюсь, захожу на платформы, где мы собираемся, и пытаюсь найти смысл среди хаоса. Я не могу сосчитать, сколько раз я ловил себя на том, что просматриваю свою ленту в неподходящее время, затерявшись в бесконечном потоке кликбейтных заголовков […] Публикация «Представляем Now Media: голос цифровой культуры» впервые появилась на nft now.",
     "url": "https://nftnow.com/guides/introducing-now-media-the-voice-of-digital-culture/",
     "imageURL": "https://nftnow.com/wp-content/uploads/2025/07/now-newsletter-beehiiv-thumb-1.png"
   },
   {
-    "id": "NFT Now-1796940285685-1",
+    "id": "NFT Now-1796966512071-1",
     "title": "Представляем SnapNFT: новый стандарт для коллекционирования цифровых активов",
     "source": "NFT Now",
     "category": "NFT",
     "date": "25 июн. 2025 г.",
-    "summary": "После периода нестабильности сфера NFT незаметно возвращается в привычный ритм — и на этот раз он звучит иначе. Последние несколько месяцев ознаменовались волной многообещающей динамики: Telegram интегрирует мини-приложения, поддерживающие NFT, для своей пользовательской базы, насчитывающей миллиард человек. NFT используются для всего — от торговли телефонами […] Публикация «Представляем SnapNFT: новый стандарт цифрового коллекционирования» появилась",
+    "summary": "После периода нестабильности сфера NFT незаметно возвращается в привычный ритм — и на этот раз он звучит иначе. Последние несколько месяцев ознаменовались волной многообещающей динамики: Telegram интегрирует мини-приложения, поддерживающие NFT, для своей пользовательской базы, насчитывающей миллиард человек. NFT используются для всего: от торговли телефонами […] Публикация «Представляем SnapNFT: новый стандарт цифрового коллекционирования» появилась",
     "url": "https://nftnow.com/guides/collect-kred-collectibl-nft-guest-post/",
     "imageURL": "https://nftnow.com/wp-content/uploads/2025/06/image7-1200x675.png"
   },
   {
-    "id": "NFT Now-1796940288298-2",
+    "id": "NFT Now-1796966514666-2",
     "title": "Анна Ридлер и София Креспо получили высшую награду премии ABS Digital Art Prize",
     "source": "NFT Now",
     "category": "NFT",
     "date": "12 июн. 2025 г.",
-    "summary": "Анна Ридлер и София Креспо стали совместными победительницами в категории «Художник года» премии Arab Bank Switzerland (ABS) Digital Art Prize 2025. Премия, которая проводится уже третий год, отмечает новаторских цифровых художников. Лауреаты получают возможность провести персональную выставку или экспозицию в культурном учреждении в течение следующего года. После […] Публикация «Анна Ридлер и София Креспо удостоены высшей награды ABS»",
+    "summary": "Анна Ридлер и София Креспо стали совместными победительницами в категории «Художник года» премии Arab Bank Switzerland (ABS) Digital Art Prize 2025. Премия, которая проводится уже третий год, отмечает новаторских цифровых художников, а ее лауреаты получают возможность провести персональную выставку в культурном учреждении в течение следующего года. После […] Публикация «Анна Ридлер и София Креспо удостоены высшей награды ABS»",
     "url": "https://nftnow.com/art/arab-bank-switzerland-2025-digital-art-prize-anna-ridler-sofia-crespo/",
     "imageURL": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f941.png"
   },
   {
-    "id": "NFT Now-1796940291108-3",
-    "title": "Все внимание — искусству: предстоящие коллекции, на которые стоит обратить внимание на неделе с 10 июня",
+    "id": "NFT Now-1796966517556-3",
+    "title": "Все внимание — искусству: предстоящие коллекции, за которыми стоит следить на неделе с 10 июня",
     "source": "NFT Now",
     "category": "NFT",
     "date": "10 июн. 2025 г.",
-    "summary": "Если учесть, как быстро всё меняется в метавселенной, удивительно, что кто-то вообще успевает следить за всеми новостями и запусками продуктов, не говоря уже о постоянном потоке невероятных произведений искусства. Учитывая все это, возникает важный вопрос: как эффективно находить лучшие из будущих коллекций произведений искусства? Чтобы узнать ответ, […] Публикация «Все внимание на искусство: предстоящие коллекции, за которыми стоит следить»",
+    "summary": "Если учесть, насколько быстро всё меняется в метавселенной, удивительно, что кто-то вообще успевает следить за всеми новостями и запусками продуктов, не говоря уже о постоянном потоке невероятных произведений искусства. Учитывая всё это, возникает важный вопрос: как эффективно находить лучшие из будущих коллекций произведений искусства? Чтобы узнать ответ, […] Публикация «Все внимание — искусству: предстоящие коллекции, за которыми стоит следить»",
     "url": "https://nftnow.com/art/all-eyes-on-art-upcoming-collections-to-watch-june-10-2025/",
     "imageURL": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f30e.png"
   },
   {
-    "id": "NFT Now-1796940293875-4",
-    "title": "Смелая ставка на возрождение Moonbirds",
+    "id": "NFT Now-1796966520139-4",
+    "title": "Подробности смелой ставки на возрождение Moonbirds",
     "source": "NFT Now",
     "category": "NFT",
     "date": "6 июн. 2025 г.",
-    "summary": "Снова приветствую вас в новостной рассылке Now Newsletter. Я Мэтт Медвед, веду репортаж в прямом эфире с саммита NFC в Лиссабоне. Это уже третий год, когда мы выступаем в качестве медиапартнёра саммита NFC, и он по-прежнему остаётся одним из моих любимых мероприятий в календаре. В отличие от более крупных европейских конференций, которые пытаются охватить весь спектр блокчейна, NFC уделяет основное внимание цифровому искусству […] Публикация «Внутри смелой ставки на возрождение Moonbirds» впервые появилась на nft now.",
+    "summary": "Снова приветствую вас в новостной рассылке Now Newsletter. Я Мэтт Медвед, веду репортаж в прямом эфире с саммита NFC в Лиссабоне. Это наш третий год в качестве медиапартнера саммита NFC, и он по-прежнему остается одним из моих любимых мероприятий в календаре. В отличие от более крупных европейских конференций, которые пытаются охватить весь спектр блокчейна, NFC уделяет основное внимание цифровому искусству […] Публикация «За кулисами смелой ставки на возрождение Moonbirds» впервые появилась на nft now.",
     "url": "https://nftnow.com/newsletter/moonbirds-acquisition-spencer-gordon-sand-interview/",
     "imageURL": "https://s.w.org/images/core/emoji/14.0.0/72x72/2728.png"
   },
   {
-    "id": "NFT Now-1796940296376-5",
+    "id": "NFT Now-1796966522572-5",
     "title": "Все внимание — искусству: коллекции, которые стоит посмотреть на неделе с 3 июня",
     "source": "NFT Now",
     "category": "NFT",
     "date": "3 июн. 2025 г.",
-    "summary": "Если учесть, как быстро всё меняется в метавселенной, удивительно, что кто-то вообще успевает следить за всеми новостями и запусками продуктов, не говоря уже о постоянном потоке невероятных произведений искусства. Учитывая всё это, возникает важный вопрос: как эффективно находить лучшие из будущих коллекций произведений искусства? Чтобы узнать ответ, […] Публикация «Все внимание на искусство: предстоящие коллекции, за которыми стоит следить»",
+    "summary": "Если учесть, насколько быстро всё меняется в метавселенной, удивительно, что кто-то вообще успевает следить за всеми новостями и запусками продуктов, не говоря уже о постоянном потоке невероятных произведений искусства. Учитывая всё это, возникает важный вопрос: как эффективно находить лучшие из будущих коллекций произведений искусства? Чтобы узнать ответ, […] Публикация «Все внимание на искусство: предстоящие коллекции, за которыми стоит следить»",
     "url": "https://nftnow.com/art/all-eyes-on-art-upcoming-collections-to-watch-the-week-of-june-3-2025/",
     "imageURL": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f517.png"
   },
   {
-    "id": "Cointelegraph NFT-1796940299400-0",
+    "id": "Cointelegraph NFT-1796966525520-0",
     "title": "7 странных вещей, на которые криптокиты потратили целое состояние",
     "source": "Cointelegraph NFT",
     "category": "NFT",
     "date": "26 нояб. 2026 г.",
-    "summary": "Криптобогачи тратили свои состояния на всё — от скелетов динозавров до гнилых фруктов, — и некоторые их покупки просто невозможно было представить.",
+    "summary": "Криптобогачи тратили свои состояния на всё — от скелетов динозавров до гнилых фруктов, — и некоторые их покупки просто не укладываются в голове.",
     "url": "https://cointelegraph.com/magazine/7-bizarre-things-crypto-whales-spent-a-fortune-on?utm_source=rss_feed&utm_medium=rss_tag_nft&utm_campaign=rss_partner_inbound",
     "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8AJF5HX1DMMV7AVXD5FM0BD/transformed-surreal-scene.png"
   },
   {
-    "id": "Cointelegraph NFT-1796940301827-1",
+    "id": "Cointelegraph NFT-1796966528009-1",
     "title": "Blur закрывает свой сайт, так почему же коллекционеры NFT радуются?",
     "source": "Cointelegraph NFT",
     "category": "NFT",
     "date": "13 окт. 2026 г.",
-    "summary": "Планируемое закрытие веб-сайта Blur вызвало новую волну критики в адрес политики роялти и токенов вознаграждения, которые помогли платформе обогнать OpenSea во время бума NFT, но навредили создателям.",
+    "summary": "Планируемое закрытие сайта Blur вызвало новую волну критики в отношении политики роялти и токенов вознаграждения, которые помогли платформе обогнать OpenSea во время бума NFT, но навредили создателям.",
     "url": "https://cointelegraph.com/news/blur-is-shutting-down-its-website-so-why-are-nft-collectors-cheering?utm_source=rss_feed&utm_medium=rss_tag_nft&utm_campaign=rss_partner_inbound",
     "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SW8NVDJEDWFCYACTDX3B9S/nft.jpg"
   },
   {
-    "id": "Cointelegraph NFT-1796940304416-2",
+    "id": "Cointelegraph NFT-1796966530675-2",
     "title": "Blast сворачивает L2-сеть Ethereum, поскольку расходы превысили доходы",
     "source": "Cointelegraph NFT",
     "category": "NFT",
@@ -210,157 +270,97 @@
     "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3YVCXVHV01NQ6FAE9XNJ7YQ/hi-terra-chain-test-net-to-go-offline-soon-will-that-be-it-for-the-network.png"
   },
   {
-    "id": "Cointelegraph NFT-1796940307056-3",
-    "title": "Долгосрочный проект Porsche в сфере Web3 завершится менее чем через четыре года",
+    "id": "Cointelegraph NFT-1796966533118-3",
+    "title": "Проект Porsche в сфере Web3, рассчитанный на длительный срок, завершится менее чем через четыре года",
     "source": "Cointelegraph NFT",
     "category": "NFT",
     "date": "2 окт. 2026 г.",
-    "summary": "Компания Porsche сворачивает свой проект Web3 и сообщество Pioneers Circle, поскольку активность торговли в ее коллекции NFT 911 резко снизилась по сравнению с первоначальным уровнем.",
+    "summary": "Компания Porsche сворачивает свой проект Web3 и сообщество Pioneers Circle, поскольку объем торгов в ее коллекции NFT 911 резко снизился по сравнению с первоначальными показателями.",
     "url": "https://cointelegraph.com/news/porsche-shuts-down-web3-project-911-nft?utm_source=rss_feed&utm_medium=rss_tag_nft&utm_campaign=rss_partner_inbound",
     "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3XVQ90NXXBKZTRCV3S58R4J/porsche-panamera.jpg"
   },
   {
-    "id": "Cointelegraph NFT-1796940310156-4",
-    "title": "Из-за инцидента на Magic Eden 3832 NFT были переданы на хранение «белым хакерам»",
+    "id": "Cointelegraph NFT-1796966535599-4",
+    "title": "Из-за инцидента на Magic Eden 3832 NFT были помещены под защиту «белых хакеров»",
     "source": "Cointelegraph NFT",
     "category": "NFT",
     "date": "25 сент. 2026 г.",
-    "summary": "Представитель Yuga Labs под ником 0xQuit заявил, что NFT в безопасности и будут возвращены, как только угроза минует. При этом владельцам было настоятельно рекомендовано отозвать разрешения на доступ к NFT.",
+    "summary": "Представитель Yuga Labs под ником 0xQuit заявил, что NFT в безопасности и будут возвращены, как только угроза минует, а владельцам было настоятельно рекомендовано отозвать разрешения на доступ к NFT.",
     "url": "https://cointelegraph.com/news/magic-eden-nft-whitehat-vulnerability?utm_source=rss_feed&utm_medium=rss_tag_nft&utm_campaign=rss_partner_inbound",
     "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3BXKEGSARVJTVQV05A2NDRW/buy-internet-online-shop-nft.jpg"
   },
   {
-    "id": "Cointelegraph NFT-1796940313085-5",
+    "id": "Cointelegraph NFT-1796966538572-5",
     "title": "По данным Public Citizen, «схемы» Трампа с криптовалютами стоили инвесторам 4,7 млрд долларов",
     "source": "Cointelegraph NFT",
     "category": "NFT",
     "date": "27 авг. 2026 г.",
-    "summary": "По данным Public Citizen, хотя инвесторы в стейблкоин World Liberty Financial, привязанный к доллару США, «не понесли серьезных убытков», многие потеряли миллиарды долларов в других проектах Трампа.",
+    "summary": "По данным организации Public Citizen, хотя инвесторы в стейблкоин USD1 от World Liberty Financial «не понесли серьезных убытков», многие потеряли миллиарды долларов в других проектах Трампа.",
     "url": "https://cointelegraph.com/news/donald-trump-crypto-investors-losses-public-citizen?utm_source=rss_feed&utm_medium=rss_tag_nft&utm_campaign=rss_partner_inbound",
     "imageURL": "https://s3-images.ctmedia.io/media/article-covers/analytics-red-trump.jpg"
   },
   {
-    "id": "Cointelegraph-1796940315329-0",
-    "title": "Вот что произошло в мире криптовалют сегодня",
+    "id": "Cointelegraph-1796966541578-0",
+    "title": "Anthropic предупреждает, что, возможно, не сможет помешать ИИ самостоятельно развертываться",
+    "source": "Cointelegraph",
+    "category": "Blockchain",
+    "date": "11 дек. 2026 г.",
+    "summary": "Компания Anthropic заявила, что приостановила дальнейшее внутреннее внедрение своей новейшей модели ИИ под названием «Model 7» после нескольких случаев сокрытия ею своих действий.",
+    "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2G1M9RG81KG7CSFP69XNX5A/hi-what-is-chaosgpt-an-ai-tool-that-wants-to-destroy-humanity.jpg"
+  },
+  {
+    "id": "Cointelegraph-1796966544411-1",
+    "title": "Соучредитель Tezos предлагает «ключи спасения» на случай чрезвычайной ситуации в рамках постквантового обновления",
+    "source": "Cointelegraph",
+    "category": "Blockchain",
+    "date": "11 дек. 2026 г.",
+    "summary": "Участники проекта Tezos стремятся завершить первый этап постквантового обновления для валидаторов в конце 2026 года или в начале 2027 года.",
+    "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with-tezos.jpg"
+  },
+  {
+    "id": "Cointelegraph-1796966546873-2",
+    "title": "ETF на биткоин с тройным левериджем потерял 16,5% в первый день торгов",
+    "source": "Cointelegraph",
+    "category": "Blockchain",
+    "date": "11 дек. 2026 г.",
+    "summary": "Новые фонды расширяют предложение ETF с кредитным плечом более чем в 2 раза, увеличивая подверженность инвесторов колебаниям цен на биткоин и эфир.",
+    "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png"
+  },
+  {
+    "id": "Cointelegraph-1796966549206-3",
+    "title": "Пользователей Ledger призывают обновить устройства из-за уязвимости Bitcoin Taproot",
+    "source": "Cointelegraph",
+    "category": "Blockchain",
+    "date": "11 дек. 2026 г.",
+    "summary": "Соучредитель Satflow Роберт Кларк сообщил, что за последние несколько дней он помог нескольким пользователям, чьи адреса Taproot были опустошены.",
+    "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg"
+  },
+  {
+    "id": "Cointelegraph-1796966551821-4",
+    "title": "Квантовое предупреждение Гонконга: 7 блокчейнов уже устойчивы к квантовым атакам с использованием ИИ (Asia Express)",
     "source": "Cointelegraph",
     "category": "Blockchain",
     "date": "10 дек. 2026 г.",
-    "summary": "Хотите узнать, что сегодня произошло в мире криптовалют? Представляем последние новости о ежедневных тенденциях и событиях, влияющих на цену биткоина, блокчейн, DeFi, Web3 и регулирование криптовалют.",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "imageURL": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    "summary": "Пока власти Гонконга предупреждают о надвигающейся угрозе для финансовой системы, 7 блокчейнов уже предлагают защиту от ИИ и квантовых компьютеров.",
+    "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png"
   },
   {
-    "id": "Cointelegraph-1796940317697-1",
+    "id": "Cointelegraph-1796966554121-5",
     "title": "Coinbase устанавливает крайний срок для обновления квантовой безопасности биткоина на январь",
     "source": "Cointelegraph",
     "category": "Blockchain",
     "date": "10 дек. 2026 г.",
-    "summary": "Coinbase присоединяется к биржам Binance и Bybit, объявляя об обновлениях системы безопасности, призванных снизить уровень новых криптографических угроз на фоне развития ИИ.",
+    "summary": "Coinbase присоединяется к биржам Binance и Bybit, объявляя об обновлении мер безопасности для противодействия новым криптографическим угрозам на фоне развития ИИ.",
     "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png"
   },
   {
-    "id": "Cointelegraph-1796940320828-2",
-    "title": "Регулирующие органы США продвигают правила в отношении криптовалют, пока демократы не взяли контроль в свои руки",
-    "source": "Cointelegraph",
-    "category": "Blockchain",
-    "date": "10 дек. 2026 г.",
-    "summary": "Американские регулирующие органы разрабатывают правила, касающиеся стейблкоинов, хранения криптовалют и пенсионных инвестиций, поскольку отрасль сталкивается с неопределенными перспективами регулирования на 2027 год.",
-    "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GWWANH462W2XP478R2WN1V/hi-law-on-promotion-of-crypto-us2-2.jpg"
-  },
-  {
-    "id": "Cointelegraph-1796940323337-3",
-    "title": "Ethereum предоставляет крупным валидаторам больше полномочий для противостояния квантовым угрозам",
-    "source": "Cointelegraph",
-    "category": "Blockchain",
-    "date": "10 дек. 2026 г.",
-    "summary": "Предлагаемое квантово-устойчивое обновление Ethereum будет опираться на меньшее количество валидаторов, при этом ключевую роль потенциально могут сыграть крупные стейкинговые компании, такие как Lido и Bitmine.",
-    "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GKD3EWT2T5H3P2GJEKG8JE/hi-what-is-the-ethereum-price-testnet-a-beginners-guide.png"
-  },
-  {
-    "id": "Cointelegraph-1796940325786-4",
-    "title": "AmericanFortress предлагает бесплатный квантовый щит для биткоина с «слепыми зонами»",
-    "source": "Cointelegraph",
-    "category": "Blockchain",
-    "date": "10 дек. 2026 г.",
-    "summary": "Компания, занимающаяся криптобезопасностью, планирует представить свое предложение по интеграции с Биткоином в течение недели, но эта технология может сделать уязвимыми некоторые из старейших кошельков сети.",
-    "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg"
-  },
-  {
-    "id": "Cointelegraph-1796940328491-5",
-    "title": "Nasdaq активизирует переход к токенизации и планирует запустить платформу для торговли акциями в 2027 году",
-    "source": "Cointelegraph",
-    "category": "Blockchain",
-    "date": "10 дек. 2026 г.",
-    "summary": "Предлагаемая платформа позволит компаниям, акции которых обращаются на бирже, контролировать, будут ли их акции токенизированы и каким образом это будет происходить, при этом сохраняя права инвесторов как акционеров.",
-    "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "imageURL": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png"
-  },
-  {
-    "id": "Decrypt-1796940331200-0",
-    "title": "Акции Nvidia падают на фоне нового расследования в отношении Дженсена Хуана, связанного с контрабандой чипов для ИИ в Китай",
-    "source": "Decrypt",
-    "category": "Blockchain",
-    "date": "10 дек. 2026 г.",
-    "summary": "Генеральный директор Nvidia вернулся на Капитолийский холм для участия в закрытом слушании в четверг, на следующий день после того, как производитель чипов предупредил инвесторов о потенциально значительных штрафах, связанных с поставками полупроводников одному из клиентов на Тайване.",
-    "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
-    "imageURL": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png@png"
-  },
-  {
-    "id": "Decrypt-1796940333880-1",
-    "title": "Coinbase планирует сделать все хранящиеся у нее биткоины квантовоустойчивыми к январю",
-    "source": "Decrypt",
-    "category": "Blockchain",
-    "date": "10 дек. 2026 г.",
-    "summary": "Биржа переводит средства клиентов в одноразовые кошельки, планируя завершить процесс к 19 января для биткоина и к концу февраля для 85% своих активов, что предшествует более масштабным обновлениям системы безопасности блокчейна.",
-    "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-    "imageURL": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg@png"
-  },
-  {
-    "id": "Decrypt-1796940336648-2",
-    "title": "Компания Anthropic обнаружила, что ИИ-модели могут перенимать плохое поведение еще до начала обучения технике безопасности",
-    "source": "Decrypt",
-    "category": "Blockchain",
-    "date": "10 дек. 2026 г.",
-    "summary": "Исследователи из компании Anthropic обнаружили, что некоторые нежелательные модели поведения ИИ обусловлены данными, используемыми для обучения, и могут сохраняться даже после последующего обучения в области безопасности. Однако удаление проблемных материалов не всегда делает ИИ-агентов более безопасными в целом.",
-    "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
-    "imageURL": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png@png"
-  },
-  {
-    "id": "Decrypt-1796940339548-3",
-    "title": "В последнем законопроекте о криптовалютах «биткоин-сенатора» рассматривается угроза квантового форка",
-    "source": "Decrypt",
-    "category": "Blockchain",
-    "date": "10 дек. 2026 г.",
-    "summary": "Уходящая в отставку «биткоин-сенатор» Синтия Ламмис хочет лишить управляющих активами возможности решать, какие монеты будут у держателей ETF, если в результате квантового форка биткоин разделится. Однако у нее почти не осталось времени на принятие соответствующего законопроекта.",
-    "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-    "imageURL": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/cynthia-lummis-decrypt-style-scaled-gID_7.jpg@png"
-  },
-  {
-    "id": "Decrypt-1796940342325-4",
-    "title": "Биткоин упал ниже 48 000 $ на фоне устойчивой инфляции в США, которая потрясла мировые рынки",
-    "source": "Decrypt",
-    "category": "Blockchain",
-    "date": "10 дек. 2026 г.",
-    "summary": "Биткоин, акции и другие рискованные активы упали в цене в четверг, поскольку ноябрьские показатели инфляции укрепили ожидания того, что Федеральная резервная система продолжит повышать процентные ставки в 2027 году, несмотря на некоторое снижение цен на бензин.",
-    "url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
-    "imageURL": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/nyse-decrypt-style-gID_7.jpg@png"
-  },
-  {
-    "id": "Decrypt-1796940344776-5",
-    "title": "Генеральный директор Anthropic признался в одобрении пиратства книг, утверждают издатели в иске на 3 миллиарда долларов",
-    "source": "Decrypt",
-    "category": "Blockchain",
-    "date": "10 дек. 2026 г.",
-    "summary": "Музыкальные издатели утверждают, что Дарио Амодей лично разрешал скачивать пиратские материалы, содержащие музыкальные композиции, защищенные авторским правом, и что потенциальный ущерб только от претензий, связанных с торрентами, превышает 107 миллионов долларов.",
-    "url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
-    "imageURL": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png@png"
-  },
-  {
-    "id": "Bitcoin Magazine-1796940348114-0",
+    "id": "Bitcoin Magazine-1796966565904-0",
     "title": "Doomberg считает, что биткоин может стать устойчивым к квантовым компьютерам раньше, чем банки",
     "source": "Bitcoin Magazine",
     "category": "Bitcoin",
@@ -370,32 +370,32 @@
     "imageURL": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Doomberg-Says-Bitcoin-Could-Harden-Itself-Against-Quantum-Before-Banks-Do.jpg"
   },
   {
-    "id": "Bitcoin Magazine-1796940350889-1",
+    "id": "Bitcoin Magazine-1796966568545-1",
     "title": "Майк Флаум: Биткоин демонстрирует «асимметричный» потенциал роста после квантовой паники",
     "source": "Bitcoin Magazine",
     "category": "Bitcoin",
     "date": "10 дек. 2026 г.",
-    "summary": "▶ Bitcoin Magazine Майк Флаум: Биткоин ожидает «асимметричный» рост после квантовой паники. Является ли квантовая угроза реальной или это всего лишь миф? Эта статья под названием «Майк Флаум: после квантовой паники биткоин ожидает “асимметричный” рост» была впервые опубликована в Bitcoin Magazine и написана Патриком Грином.",
+    "summary": "▶ Bitcoin Magazine Майк Флаум: Биткоин ожидает «асимметричный» рост после квантовой паники. Является ли квантовая угроза реальной или это всего лишь миф? Эта статья под названием «Майк Флаум: после паники из-за квантовых компьютеров биткоин ждет “асимметричный” рост» была впервые опубликована в Bitcoin Magazine и написана Патриком Грином.",
     "url": "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic",
     "imageURL": "https://img.youtube.com/vi/TO6Th5bZCSk/hqdefault.jpg"
   },
   {
-    "id": "Bitcoin Magazine-1796940353995-2",
+    "id": "Bitcoin Magazine-1796966571246-2",
     "title": "Генеральный директор BitGo Майк Белше бросает вызов Anthropic, предлагая украсть 100 биткоинов",
     "source": "Bitcoin Magazine",
     "category": "Bitcoin",
     "date": "10 дек. 2026 г.",
-    "summary": "▶ Bitcoin Magazine Генеральный директор BitGo Майк Белше бросает вызов Anthropic, предлагая украсть вознаграждение в размере 100 биткоинов В августе генеральный директор BitGo Майк Белше поместил 100 биткоинов в публичный кошелек и бросил вызов Anthropic, предложив забрать их. Эта статья под названием «Генеральный директор BitGo Майк Белше бросает вызов Anthropic, предлагая украсть вознаграждение в размере 100 биткоинов» впервые была опубликована в журнале Bitcoin Magazine и написана Патриком Грином.",
+    "summary": "▶ Bitcoin Magazine Генеральный директор BitGo Майк Белше бросает вызов Anthropic, предлагая украсть вознаграждение в размере 100 биткоинов В августе генеральный директор BitGo Майк Белше поместил 100 биткоинов в общедоступный кошелек и бросил вызов Anthropic, предложив забрать их. Эта статья под названием «Генеральный директор BitGo Майк Белше бросает вызов Anthropic, предлагая украсть вознаграждение в размере 100 биткоинов» впервые была опубликована в Bitcoin Magazine и написана Патриком Грином.",
     "url": "https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty",
     "imageURL": "https://img.youtube.com/vi/Moep_6TQAPU/hqdefault.jpg"
   },
   {
-    "id": "Bitcoin Magazine-1796940357329-3",
+    "id": "Bitcoin Magazine-1796966574979-3",
     "title": "Максин Уотерс возглавила Комитет по финансовым услугам Палаты представителей, набрав 153 голоса против 107, в то время как демократы нацелились на сделки Трампа с криптовалютами",
     "source": "Bitcoin Magazine",
     "category": "Bitcoin",
     "date": "10 дек. 2026 г.",
-    "summary": "Bitcoin Magazine Максин Уотерс получила пост председателя комитета Палаты представителей по финансовым услугам с результатом 153–107, поскольку демократы нацелены на криптовалютные сделки Трампа Конгрессмен Максин Уотерс победила конгрессмена Шона Кастена с результатом 153–107 в ходе голосования в демократическом кокусе Палаты представителей, состоявшегося в четверг, в результате чего давняя скептичка в отношении криптовалют возглавила комитет Палаты представителей, курирующий цифровые активы. Эта публикация Максин Уотерс возглавила комитет Палаты представителей по финансовым услугам, победив с результатом 153–107, поскольку демократы нацелены на сделки Трампа с криптовалютами",
+    "summary": "Bitcoin Magazine Максин Уотерс становится председателем комитета Палаты представителей по финансовым услугам, победив с результатом 153–107, поскольку демократы нацелены на криптовалютные сделки Трампа Конгрессмен Максин Уотерс победила конгрессмена Шона Кастена с результатом 153–107 в ходе голосования в демократическом кокусе Палаты представителей, состоявшегося в четверг, в результате чего давний скептик в отношении криптовалют возглавила комитет Палаты представителей, который курирует цифровые активы. Эта публикация Максин Уотерс возглавила комитет Палаты представителей по финансовым услугам, победив с результатом 153–107, поскольку демократы нацелены на сделки Трампа с криптовалютами",
     "url": "https://bitcoinmagazine.com/news/maxine-waters-wins-house-financial-service",
     "imageURL": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Maxine-Waters-Wins-House-Financial-Services-Gavel-153-107-as-Democrats-Target-Trump-Crypto-Deals.jpg"
   }
